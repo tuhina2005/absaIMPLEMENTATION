@@ -1,0 +1,51 @@
+restaurant_name,business_id,stars,clean_text,sentences
+Luigi's Italian Bistro,B1,5,the pizza was amazing and the pasta was perfectly cooked. loved the ambience and the service was quick.,"['the pizza was amazing and the pasta was perfectly cooked.', 'loved the ambience and the service was quick.']"
+Luigi's Italian Bistro,B1,4,good food overall but the garlic bread was slightly burnt. service was polite though.,"['good food overall but the garlic bread was slightly burnt.', 'service was polite though.']"
+Luigi's Italian Bistro,B1,5,absolutely wonderful margherita pizza. best italian food around!,"['absolutely wonderful margherita pizza.', 'best italian food around!']"
+Luigi's Italian Bistro,B1,3,the pasta lacked salt and the waiter seemed distracted. ambience was nice though.,"['the pasta lacked salt and the waiter seemed distracted.', 'ambience was nice though.']"
+Luigi's Italian Bistro,B1,4,loved the risotto. portion size is small for the price.,"['loved the risotto.', 'portion size is small for the price.']"
+Luigi's Italian Bistro,B1,5,pesto pasta was delicious. staff was friendly and attentive.,"['pesto pasta was delicious.', 'staff was friendly and attentive.']"
+Luigi's Italian Bistro,B1,4,pizza crust was crispy but toppings could be fresher.,['pizza crust was crispy but toppings could be fresher.']
+Luigi's Italian Bistro,B1,2,very slow service today. pasta was cold.,"['very slow service today.', 'pasta was cold.']"
+Luigi's Italian Bistro,B1,5,amazing tiramisu and great coffee! highly recommended.,"['amazing tiramisu and great coffee!', 'highly recommended.']"
+Luigi's Italian Bistro,B1,4,good italian flavours but the place gets crowded.,['good italian flavours but the place gets crowded.']
+Spice Route Indian Kitchen,B2,5,the biryani was fragrant and flavorful. loved the chicken tikka as well!,"['the biryani was fragrant and flavorful.', 'loved the chicken tikka as well!']"
+Spice Route Indian Kitchen,B2,4,great dal and naan. a bit spicy but delicious.,"['great dal and naan.', 'a bit spicy but delicious.']"
+Spice Route Indian Kitchen,B2,3,service was slow. food tasted good but portions small.,"['service was slow.', 'food tasted good but portions small.']"
+Spice Route Indian Kitchen,B2,5,one of the best curries i've had. staff was very friendly!,"[""one of the best curries i've had."", 'staff was very friendly!']"
+Spice Route Indian Kitchen,B2,2,the biryani was dry today and not worth the price.,['the biryani was dry today and not worth the price.']
+Spice Route Indian Kitchen,B2,4,loved the masala chai and paneer tikka.,['loved the masala chai and paneer tikka.']
+Spice Route Indian Kitchen,B2,5,amazing indian flavours. highly authentic.,"['amazing indian flavours.', 'highly authentic.']"
+Spice Route Indian Kitchen,B2,3,good taste but the restaurant was not very clean.,['good taste but the restaurant was not very clean.']
+Spice Route Indian Kitchen,B2,4,loved the chaat and the garlic naan.,['loved the chaat and the garlic naan.']
+Spice Route Indian Kitchen,B2,5,perfect curry and great ambience.,['perfect curry and great ambience.']
+Sakura Japanese Dining,B3,4,sushi was fresh and the ramen was perfect. loved the peaceful ambience.,"['sushi was fresh and the ramen was perfect.', 'loved the peaceful ambience.']"
+Sakura Japanese Dining,B3,5,amazing tempura and miso soup. great service!,"['amazing tempura and miso soup.', 'great service!']"
+Sakura Japanese Dining,B3,3,good sushi but the ramen was bland.,['good sushi but the ramen was bland.']
+Sakura Japanese Dining,B3,4,nice japanese flavours. loved the udon noodles.,"['nice japanese flavours.', 'loved the udon noodles.']"
+Sakura Japanese Dining,B3,5,amazing ambience and super fresh salmon sushi.,['amazing ambience and super fresh salmon sushi.']
+Sakura Japanese Dining,B3,3,ramen was salty and overpriced.,['ramen was salty and overpriced.']
+Sakura Japanese Dining,B3,4,sushi platter was good but service was slow.,['sushi platter was good but service was slow.']
+Sakura Japanese Dining,B3,5,absolutely loved the sashimi. very fresh.,"['absolutely loved the sashimi.', 'very fresh.']"
+Sakura Japanese Dining,B3,4,udon was tasty but portion small.,['udon was tasty but portion small.']
+Sakura Japanese Dining,B3,5,best japanese restaurant in town!,['best japanese restaurant in town!']
+El Amigo Mexican Grill,B4,4,the tacos were delicious and the burrito was huge. loved the salsa too!,"['the tacos were delicious and the burrito was huge.', 'loved the salsa too!']"
+El Amigo Mexican Grill,B4,3,good food but the nachos were soggy.,['good food but the nachos were soggy.']
+El Amigo Mexican Grill,B4,5,best tacos ever! amazing spices.,"['best tacos ever!', 'amazing spices.']"
+El Amigo Mexican Grill,B4,4,loved the quesadillas and the ambience.,['loved the quesadillas and the ambience.']
+El Amigo Mexican Grill,B4,3,"burrito lacked flavour, but tacos were good.","['burrito lacked flavour, but tacos were good.']"
+El Amigo Mexican Grill,B4,4,great mexican spices. loved the churros!,"['great mexican spices.', 'loved the churros!']"
+El Amigo Mexican Grill,B4,5,amazing burrito bowl and very friendly staff.,['amazing burrito bowl and very friendly staff.']
+El Amigo Mexican Grill,B4,4,tacos were great but service was slow.,['tacos were great but service was slow.']
+El Amigo Mexican Grill,B4,3,nachos were cold but burrito was decent.,['nachos were cold but burrito was decent.']
+El Amigo Mexican Grill,B4,4,good mexican food overall!,['good mexican food overall!']
+Big Bob's Diner,B5,5,loved the burgers and fries. great milkshakes too!,"['loved the burgers and fries.', 'great milkshakes too!']"
+Big Bob's Diner,B5,4,good steak and crispy fries. service was fast.,"['good steak and crispy fries.', 'service was fast.']"
+Big Bob's Diner,B5,3,burgers tasted good but fries were too salty.,['burgers tasted good but fries were too salty.']
+Big Bob's Diner,B5,4,nice ambience. loved the bbq ribs.,"['nice ambience.', 'loved the bbq ribs.']"
+Big Bob's Diner,B5,5,amazing burgers and great milkshakes.,['amazing burgers and great milkshakes.']
+Big Bob's Diner,B5,3,steak was overcooked.,['steak was overcooked.']
+Big Bob's Diner,B5,4,good american flavours. loved the onion rings.,"['good american flavours.', 'loved the onion rings.']"
+Big Bob's Diner,B5,5,great burgers. one of my favourites now!,"['great burgers.', 'one of my favourites now!']"
+Big Bob's Diner,B5,4,good fries and tasty milkshakes.,['good fries and tasty milkshakes.']
+Big Bob's Diner,B5,3,service was slow but food tasted nice.,['service was slow but food tasted nice.']

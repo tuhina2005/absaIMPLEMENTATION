@@ -1,0 +1,55 @@
+review_id,user_id,business_id,stars,useful,funny,cool,text,date,restaurant_name
+1,U1,B1,5,2,0,1,"The pizza was amazing and the pasta was perfectly cooked. Loved the ambience and the service was quick.",2024-01-10,Luigi's Italian Bistro
+2,U2,B1,4,1,0,0,"Good food overall but the garlic bread was slightly burnt. Service was polite though.",2024-01-12,Luigi's Italian Bistro
+3,U3,B1,5,0,0,0,"Absolutely wonderful margherita pizza. Best Italian food around!",2024-01-14,Luigi's Italian Bistro
+4,U4,B1,3,0,1,0,"The pasta lacked salt and the waiter seemed distracted. Ambience was nice though.",2024-01-16,Luigi's Italian Bistro
+5,U5,B1,4,0,0,0,"Loved the risotto. Portion size is small for the price.",2024-01-17,Luigi's Italian Bistro
+6,U6,B1,5,3,0,1,"Pesto pasta was delicious. Staff was friendly and attentive.",2024-01-19,Luigi's Italian Bistro
+7,U7,B1,4,0,0,0,"Pizza crust was crispy but toppings could be fresher.",2024-01-20,Luigi's Italian Bistro
+8,U8,B1,2,0,0,0,"Very slow service today. Pasta was cold.",2024-01-21,Luigi's Italian Bistro
+9,U9,B1,5,1,0,0,"Amazing tiramisu and great coffee! Highly recommended.",2024-01-22,Luigi's Italian Bistro
+10,U10,B1,4,0,0,0,"Good Italian flavours but the place gets crowded.",2024-01-23,Luigi's Italian Bistro
+
+11,U11,B2,5,0,0,0,"The biryani was fragrant and flavorful. Loved the chicken tikka as well!",2024-01-10,Spice Route Indian Kitchen
+12,U12,B2,4,0,0,0,"Great dal and naan. A bit spicy but delicious.",2024-01-12,Spice Route Indian Kitchen
+13,U13,B2,3,0,0,0,"Service was slow. Food tasted good but portions small.",2024-01-14,Spice Route Indian Kitchen
+14,U14,B2,5,1,0,0,"One of the best curries I've had. Staff was very friendly!",2024-01-15,Spice Route Indian Kitchen
+15,U15,B2,2,0,0,0,"The biryani was dry today and not worth the price.",2024-01-16,Spice Route Indian Kitchen
+16,U16,B2,4,0,0,1,"Loved the masala chai and paneer tikka.",2024-01-18,Spice Route Indian Kitchen
+17,U17,B2,5,0,0,0,"Amazing Indian flavours. Highly authentic.",2024-01-19,Spice Route Indian Kitchen
+18,U18,B2,3,0,1,0,"Good taste but the restaurant was not very clean.",2024-01-20,Spice Route Indian Kitchen
+19,U19,B2,4,0,0,0,"Loved the chaat and the garlic naan.",2024-01-21,Spice Route Indian Kitchen
+20,U20,B2,5,0,0,0,"Perfect curry and great ambience.",2024-01-22,Spice Route Indian Kitchen
+
+21,U21,B3,4,0,0,0,"Sushi was fresh and the ramen was perfect. Loved the peaceful ambience.",2024-01-10,Sakura Japanese Dining
+22,U22,B3,5,0,0,0,"Amazing tempura and miso soup. Great service!",2024-01-12,Sakura Japanese Dining
+23,U23,B3,3,0,0,0,"Good sushi but the ramen was bland.",2024-01-13,Sakura Japanese Dining
+24,U24,B3,4,0,0,1,"Nice Japanese flavours. Loved the udon noodles.",2024-01-14,Sakura Japanese Dining
+25,U25,B3,5,1,0,0,"Amazing ambience and super fresh salmon sushi.",2024-01-15,Sakura Japanese Dining
+26,U26,B3,3,0,0,0,"Ramen was salty and overpriced.",2024-01-16,Sakura Japanese Dining
+27,U27,B3,4,0,0,0,"Sushi platter was good but service was slow.",2024-01-17,Sakura Japanese Dining
+28,U28,B3,5,0,0,0,"Absolutely loved the sashimi. Very fresh.",2024-01-18,Sakura Japanese Dining
+29,U29,B3,4,0,0,0,"Udon was tasty but portion small.",2024-01-19,Sakura Japanese Dining
+30,U30,B3,5,0,0,0,"Best Japanese restaurant in town!",2024-01-20,Sakura Japanese Dining
+
+31,U31,B4,4,0,0,0,"The tacos were delicious and the burrito was huge. Loved the salsa too!",2024-01-10,El Amigo Mexican Grill
+32,U32,B4,3,0,0,0,"Good food but the nachos were soggy.",2024-01-12,El Amigo Mexican Grill
+33,U33,B4,5,0,0,0,"Best tacos ever! Amazing spices.",2024-01-13,El Amigo Mexican Grill
+34,U34,B4,4,0,0,0,"Loved the quesadillas and the ambience.",2024-01-15,El Amigo Mexican Grill
+35,U35,B4,3,0,0,0,"Burrito lacked flavour, but tacos were good.",2024-01-16,El Amigo Mexican Grill
+36,U36,B4,4,0,0,0,"Great Mexican spices. Loved the churros!",2024-01-17,El Amigo Mexican Grill
+37,U37,B4,5,1,0,0,"Amazing burrito bowl and very friendly staff.",2024-01-18,El Amigo Mexican Grill
+38,U38,B4,4,0,0,0,"Tacos were great but service was slow.",2024-01-19,El Amigo Mexican Grill
+39,U39,B4,3,0,0,0,"Nachos were cold but burrito was decent.",2024-01-20,El Amigo Mexican Grill
+40,U40,B4,4,0,0,0,"Good Mexican food overall!",2024-01-21,El Amigo Mexican Grill
+
+41,U41,B5,5,0,0,0,"Loved the burgers and fries. Great milkshakes too!",2024-01-10,Big Bob's Diner
+42,U42,B5,4,0,0,0,"Good steak and crispy fries. Service was fast.",2024-01-12,Big Bob's Diner
+43,U43,B5,3,0,0,0,"Burgers tasted good but fries were too salty.",2024-01-13,Big Bob's Diner
+44,U44,B5,4,0,0,0,"Nice ambience. Loved the BBQ ribs.",2024-01-14,Big Bob's Diner
+45,U45,B5,5,0,0,0,"Amazing burgers and great milkshakes.",2024-01-15,Big Bob's Diner
+46,U46,B5,3,0,0,0,"Steak was overcooked.",2024-01-16,Big Bob's Diner
+47,U47,B5,4,0,0,0,"Good American flavours. Loved the onion rings.",2024-01-17,Big Bob's Diner
+48,U48,B5,5,0,0,0,"Great burgers. One of my favourites now!",2024-01-18,Big Bob's Diner
+49,U49,B5,4,0,0,0,"Good fries and tasty milkshakes.",2024-01-19,Big Bob's Diner
+50,U50,B5,3,0,0,0,"Service was slow but food tasted nice.",2024-01-21,Big Bob's Diner

@@ -1,0 +1,83 @@
+{
+  "Luigi's Italian Bistro": {
+    "food": 0.29411764705882354,
+    "service": 0.5,
+    "ambience": 0.0,
+    "price": 0.25,
+    "food_items": {
+      "risotto": 1.0,
+      "portion size": -1.0,
+      "tiramisu": 1.0,
+      "coffee": 1.0,
+      "place": -1.0
+    },
+    "food_item_counts": {
+      "risotto": 1,
+      "portion size": 1,
+      "tiramisu": 1,
+      "coffee": 1,
+      "place": 1
+    },
+    "review_count": 10
+  },
+  "Spice Route Indian Kitchen": {
+    "food": 0.6875,
+    "service": 1.0,
+    "ambience": 0.0,
+    "price": -0.5,
+    "food_items": {
+      "dal": 1.0,
+      "portions": -1.0,
+      "masala chai": 1.0,
+      "indian": 1.0
+    },
+    "food_item_counts": {
+      "dal": 1,
+      "portions": 1,
+      "masala chai": 1,
+      "indian": 1
+    },
+    "review_count": 10
+  },
+  "Sakura Japanese Dining": {
+    "food": 0.6666666666666666,
+    "service": 1.0,
+    "ambience": 0.0,
+    "price": 0.0,
+    "food_items": {
+      "japanese flavours": 1.0,
+      "udon": 1.0,
+      "portion": -1.0
+    },
+    "food_item_counts": {
+      "japanese flavours": 1,
+      "udon": 1,
+      "portion": 1
+    },
+    "review_count": 10
+  },
+  "El Amigo Mexican Grill": {
+    "food": 0.6666666666666666,
+    "service": 1.0,
+    "ambience": 0.0,
+    "price": -1.0,
+    "food_items": {},
+    "food_item_counts": {},
+    "review_count": 10
+  },
+  "Big Bob's Diner": {
+    "food": 0.7647058823529411,
+    "service": 1.0,
+    "ambience": 0.0,
+    "price": 0.0,
+    "food_items": {
+      "milkshakes": 1.0,
+      "flavours": 1.0
+    },
+    "food_item_counts": {
+      "milkshakes": 3,
+      "flavours": 1
+    },
+    "review_count": 10
+  }
+}

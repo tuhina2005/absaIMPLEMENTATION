@@ -1,0 +1,776 @@
+{
+  "0": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "pizza",
+        "Positive"
+      ],
+      [
+        "pasta",
+        "Positive"
+      ],
+      [
+        "ambience",
+        "Positive"
+      ],
+      [
+        "service",
+        "Positive"
+      ]
+    ]
+  },
+  "1": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "food",
+        "Positive"
+      ],
+      [
+        "garlic bread",
+        "Negative"
+      ],
+      [
+        "service",
+        "Positive"
+      ]
+    ]
+  },
+  "2": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "margherita pizza",
+        "Positive"
+      ],
+      [
+        "food",
+        "Positive"
+      ]
+    ]
+  },
+  "3": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "pasta",
+        "Neutral"
+      ],
+      [
+        "salt",
+        "Neutral"
+      ],
+      [
+        "waiter",
+        "Negative"
+      ],
+      [
+        "ambience",
+        "Positive"
+      ]
+    ]
+  },
+  "4": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "risotto",
+        "Positive"
+      ],
+      [
+        "portion size",
+        "Negative"
+      ],
+      [
+        "price",
+        "Neutral"
+      ]
+    ]
+  },
+  "5": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "pesto pasta",
+        "Positive"
+      ],
+      [
+        "staff",
+        "Positive"
+      ]
+    ]
+  },
+  "6": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "pizza crust",
+        "Positive"
+      ],
+      [
+        "toppings",
+        "Negative"
+      ]
+    ]
+  },
+  "7": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "stars": 2.0,
+    "aspects": [
+      [
+        "service",
+        "Negative"
+      ],
+      [
+        "pasta",
+        "Negative"
+      ]
+    ]
+  },
+  "8": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "tiramisu",
+        "Positive"
+      ],
+      [
+        "coffee",
+        "Positive"
+      ]
+    ]
+  },
+  "9": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "italian",
+        "Positive"
+      ],
+      [
+        "place",
+        "Negative"
+      ]
+    ]
+  },
+  "10": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "biryani",
+        "Positive"
+      ],
+      [
+        "chicken tikka",
+        "Positive"
+      ]
+    ]
+  },
+  "11": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "dal",
+        "Positive"
+      ],
+      [
+        "naan",
+        "Positive"
+      ]
+    ]
+  },
+  "12": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "service",
+        "Negative"
+      ],
+      [
+        "food",
+        "Positive"
+      ],
+      [
+        "portions",
+        "Negative"
+      ]
+    ]
+  },
+  "13": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "curries",
+        "Positive"
+      ],
+      [
+        "staff",
+        "Positive"
+      ]
+    ]
+  },
+  "14": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "stars": 2.0,
+    "aspects": [
+      [
+        "biryani",
+        "Negative"
+      ],
+      [
+        "price",
+        "Neutral"
+      ]
+    ]
+  },
+  "15": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "masala chai",
+        "Positive"
+      ],
+      [
+        "paneer tikka",
+        "Positive"
+      ]
+    ]
+  },
+  "16": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "indian",
+        "Positive"
+      ]
+    ]
+  },
+  "17": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "taste",
+        "Positive"
+      ],
+      [
+        "restaurant",
+        "Neutral"
+      ]
+    ]
+  },
+  "18": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "chaat",
+        "Positive"
+      ],
+      [
+        "garlic naan",
+        "Positive"
+      ]
+    ]
+  },
+  "19": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "curry",
+        "Positive"
+      ],
+      [
+        "ambience",
+        "Positive"
+      ]
+    ]
+  },
+  "20": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "sushi",
+        "Positive"
+      ],
+      [
+        "ramen",
+        "Positive"
+      ],
+      [
+        "ambience",
+        "Positive"
+      ]
+    ]
+  },
+  "21": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "tempura",
+        "Positive"
+      ],
+      [
+        "miso soup",
+        "Positive"
+      ],
+      [
+        "service",
+        "Positive"
+      ]
+    ]
+  },
+  "22": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "sushi",
+        "Positive"
+      ],
+      [
+        "ramen",
+        "Neutral"
+      ]
+    ]
+  },
+  "23": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "japanese flavours",
+        "Positive"
+      ],
+      [
+        "noodles",
+        "Positive"
+      ]
+    ]
+  },
+  "24": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "ambience",
+        "Positive"
+      ],
+      [
+        "salmon sushi",
+        "Positive"
+      ]
+    ]
+  },
+  "25": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "ramen",
+        "Negative"
+      ]
+    ]
+  },
+  "26": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "sushi platter",
+        "Positive"
+      ],
+      [
+        "service",
+        "Negative"
+      ]
+    ]
+  },
+  "27": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "sashimi",
+        "Positive"
+      ]
+    ]
+  },
+  "28": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "udon",
+        "Positive"
+      ],
+      [
+        "portion",
+        "Negative"
+      ]
+    ]
+  },
+  "29": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "restaurant",
+        "Positive"
+      ]
+    ]
+  },
+  "30": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "tacos",
+        "Positive"
+      ],
+      [
+        "burrito",
+        "Positive"
+      ],
+      [
+        "salsa",
+        "Positive"
+      ]
+    ]
+  },
+  "31": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "food",
+        "Positive"
+      ],
+      [
+        "nachos",
+        "Negative"
+      ]
+    ]
+  },
+  "32": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "tacos",
+        "Positive"
+      ],
+      [
+        "spices",
+        "Positive"
+      ]
+    ]
+  },
+  "33": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "quesadillas",
+        "Positive"
+      ],
+      [
+        "ambience",
+        "Positive"
+      ]
+    ]
+  },
+  "34": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "burrito",
+        "Neutral"
+      ],
+      [
+        "flavour",
+        "Neutral"
+      ],
+      [
+        "tacos",
+        "Positive"
+      ]
+    ]
+  },
+  "35": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "spices",
+        "Positive"
+      ],
+      [
+        "churros",
+        "Positive"
+      ]
+    ]
+  },
+  "36": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "burrito bowl",
+        "Positive"
+      ],
+      [
+        "staff",
+        "Positive"
+      ]
+    ]
+  },
+  "37": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "tacos",
+        "Positive"
+      ],
+      [
+        "service",
+        "Negative"
+      ]
+    ]
+  },
+  "38": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "nachos",
+        "Negative"
+      ],
+      [
+        "burrito",
+        "Positive"
+      ]
+    ]
+  },
+  "39": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "food",
+        "Positive"
+      ]
+    ]
+  },
+  "40": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "burgers",
+        "Positive"
+      ],
+      [
+        "fries",
+        "Positive"
+      ],
+      [
+        "milkshakes",
+        "Positive"
+      ]
+    ]
+  },
+  "41": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "steak",
+        "Positive"
+      ],
+      [
+        "fries",
+        "Positive"
+      ],
+      [
+        "service",
+        "Positive"
+      ]
+    ]
+  },
+  "42": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "burgers",
+        "Positive"
+      ],
+      [
+        "fries",
+        "Negative"
+      ]
+    ]
+  },
+  "43": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "ambience",
+        "Positive"
+      ],
+      [
+        "bbq ribs",
+        "Positive"
+      ]
+    ]
+  },
+  "44": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "burgers",
+        "Positive"
+      ],
+      [
+        "milkshakes",
+        "Positive"
+      ]
+    ]
+  },
+  "45": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "steak",
+        "Negative"
+      ]
+    ]
+  },
+  "46": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "flavours",
+        "Positive"
+      ],
+      [
+        "onion rings",
+        "Positive"
+      ]
+    ]
+  },
+  "47": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "stars": 5.0,
+    "aspects": [
+      [
+        "burgers",
+        "Positive"
+      ]
+    ]
+  },
+  "48": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "stars": 4.0,
+    "aspects": [
+      [
+        "fries",
+        "Positive"
+      ],
+      [
+        "milkshakes",
+        "Positive"
+      ]
+    ]
+  },
+  "49": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "stars": 3.0,
+    "aspects": [
+      [
+        "service",
+        "Negative"
+      ],
+      [
+        "food",
+        "Positive"
+      ]
+    ]
+  }
+}

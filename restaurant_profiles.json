@@ -1,0 +1,410 @@
+{
+  "Luigi's Italian Bistro": {
+    "restaurant_name": "Luigi's Italian Bistro",
+    "business_id": "B1",
+    "review_count": 10,
+    "categories": {
+      "food": {
+        "avg_sentiment": 0.3333333333333333,
+        "top_items": {
+          "pizza": 1.0,
+          "pasta": 0.0,
+          "food": 1.0,
+          "garlic bread": -1.0,
+          "margherita pizza": 1.0,
+          "salt": 0.0,
+          "pesto pasta": 1.0,
+          "pizza crust": 1.0,
+          "toppings": -1.0
+        }
+      },
+      "service": {
+        "avg_sentiment": 0.2,
+        "top_items": {
+          "service": 0.3333333333333333,
+          "waiter": -1.0,
+          "staff": 1.0
+        }
+      },
+      "ambience": {
+        "avg_sentiment": 0.3333333333333333,
+        "top_items": {
+          "ambience": 1.0,
+          "place": -1.0
+        }
+      },
+      "price": {
+        "avg_sentiment": 0.0,
+        "top_items": {
+          "price": 0.0
+        }
+      }
+    },
+    "food_items": {
+      "pizza": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "pasta": {
+        "mentions": 3,
+        "avg_sentiment": 0.0
+      },
+      "garlic bread": {
+        "mentions": 1,
+        "avg_sentiment": -1.0
+      },
+      "margherita pizza": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "salt": {
+        "mentions": 1,
+        "avg_sentiment": 0.0
+      },
+      "risotto": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "portion size": {
+        "mentions": 1,
+        "avg_sentiment": -1.0
+      },
+      "pesto pasta": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "pizza crust": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "toppings": {
+        "mentions": 1,
+        "avg_sentiment": -1.0
+      },
+      "tiramisu": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "coffee": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      }
+    },
+    "cuisines": {}
+  },
+  "Spice Route Indian Kitchen": {
+    "restaurant_name": "Spice Route Indian Kitchen",
+    "business_id": "B2",
+    "review_count": 10,
+    "categories": {
+      "food": {
+        "avg_sentiment": 0.7692307692307693,
+        "top_items": {
+          "biryani": 0.0,
+          "chicken tikka": 1.0,
+          "naan": 1.0,
+          "food": 1.0,
+          "curries": 1.0,
+          "masala chai": 1.0,
+          "paneer tikka": 1.0,
+          "taste": 1.0,
+          "restaurant": 0.0,
+          "chaat": 1.0,
+          "garlic naan": 1.0,
+          "curry": 1.0
+        }
+      },
+      "service": {
+        "avg_sentiment": 0.0,
+        "top_items": {
+          "service": -1.0,
+          "staff": 1.0
+        }
+      },
+      "ambience": {
+        "avg_sentiment": 1.0,
+        "top_items": {
+          "ambience": 1.0
+        }
+      },
+      "price": {
+        "avg_sentiment": -0.5,
+        "top_items": {
+          "portions": -1.0,
+          "price": 0.0
+        }
+      }
+    },
+    "food_items": {
+      "biryani": {
+        "mentions": 2,
+        "avg_sentiment": 0.0
+      },
+      "chicken tikka": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "dal": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "naan": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "curries": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "masala chai": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "paneer tikka": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "taste": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "chaat": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "garlic naan": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "curry": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      }
+    },
+    "cuisines": {}
+  },
+  "Sakura Japanese Dining": {
+    "restaurant_name": "Sakura Japanese Dining",
+    "business_id": "B3",
+    "review_count": 10,
+    "categories": {
+      "food": {
+        "avg_sentiment": 0.7272727272727273,
+        "top_items": {
+          "sushi": 1.0,
+          "ramen": 0.0,
+          "tempura": 1.0,
+          "miso soup": 1.0,
+          "noodles": 1.0,
+          "salmon sushi": 1.0,
+          "sushi platter": 1.0,
+          "restaurant": 1.0
+        }
+      },
+      "service": {
+        "avg_sentiment": 0.0,
+        "top_items": {
+          "service": 0.0
+        }
+      },
+      "ambience": {
+        "avg_sentiment": 1.0,
+        "top_items": {
+          "ambience": 1.0
+        }
+      },
+      "price": {
+        "avg_sentiment": -1.0,
+        "top_items": {
+          "portion": -1.0
+        }
+      }
+    },
+    "food_items": {
+      "sushi": {
+        "mentions": 2,
+        "avg_sentiment": 1.0
+      },
+      "ramen": {
+        "mentions": 3,
+        "avg_sentiment": 0.0
+      },
+      "tempura": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "miso soup": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "japanese flavours": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "noodles": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "salmon sushi": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "sushi platter": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "sashimi": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "udon": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      }
+    },
+    "cuisines": {}
+  },
+  "El Amigo Mexican Grill": {
+    "restaurant_name": "El Amigo Mexican Grill",
+    "business_id": "B4",
+    "review_count": 10,
+    "categories": {
+      "food": {
+        "avg_sentiment": 0.6666666666666666,
+        "top_items": {
+          "tacos": 1.0,
+          "burrito": 0.6666666666666666,
+          "salsa": 1.0,
+          "food": 1.0,
+          "nachos": -1.0,
+          "spices": 1.0,
+          "quesadillas": 1.0,
+          "flavour": 0.0,
+          "churros": 1.0,
+          "burrito bowl": 1.0
+        }
+      },
+      "service": {
+        "avg_sentiment": 0.0,
+        "top_items": {
+          "staff": 1.0,
+          "service": -1.0
+        }
+      },
+      "ambience": {
+        "avg_sentiment": 1.0,
+        "top_items": {
+          "ambience": 1.0
+        }
+      },
+      "price": {
+        "avg_sentiment": 0.0,
+        "top_items": {}
+      }
+    },
+    "food_items": {
+      "tacos": {
+        "mentions": 4,
+        "avg_sentiment": 1.0
+      },
+      "burrito": {
+        "mentions": 3,
+        "avg_sentiment": 0.6666666666666666
+      },
+      "salsa": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "nachos": {
+        "mentions": 2,
+        "avg_sentiment": -1.0
+      },
+      "spices": {
+        "mentions": 2,
+        "avg_sentiment": 1.0
+      },
+      "quesadillas": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "flavour": {
+        "mentions": 1,
+        "avg_sentiment": 0.0
+      },
+      "churros": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "burrito bowl": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      }
+    },
+    "cuisines": {}
+  },
+  "Big Bob's Diner": {
+    "restaurant_name": "Big Bob's Diner",
+    "business_id": "B5",
+    "review_count": 10,
+    "categories": {
+      "food": {
+        "avg_sentiment": 0.6923076923076923,
+        "top_items": {
+          "burgers": 1.0,
+          "fries": 0.5,
+          "steak": 0.0,
+          "bbq ribs": 1.0,
+          "onion rings": 1.0,
+          "food": 1.0
+        }
+      },
+      "service": {
+        "avg_sentiment": 0.0,
+        "top_items": {
+          "service": 0.0
+        }
+      },
+      "ambience": {
+        "avg_sentiment": 1.0,
+        "top_items": {
+          "ambience": 1.0
+        }
+      },
+      "price": {
+        "avg_sentiment": 0.0,
+        "top_items": {}
+      }
+    },
+    "food_items": {
+      "burgers": {
+        "mentions": 4,
+        "avg_sentiment": 1.0
+      },
+      "fries": {
+        "mentions": 4,
+        "avg_sentiment": 0.5
+      },
+      "milkshakes": {
+        "mentions": 3,
+        "avg_sentiment": 1.0
+      },
+      "steak": {
+        "mentions": 2,
+        "avg_sentiment": 0.0
+      },
+      "bbq ribs": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "flavours": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      },
+      "onion rings": {
+        "mentions": 1,
+        "avg_sentiment": 1.0
+      }
+    },
+    "cuisines": {}
+  }
+}
